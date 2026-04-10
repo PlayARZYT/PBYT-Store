@@ -1,2 +1,1 @@
-# PBYT-Store
-PBYT Store for PBYT Apps.
+Enjoy the free to use PBYT Store with PBYT Apps!
